@@ -22,7 +22,7 @@ FeedbackControl provides a modern, cross-platform interface for controlling opti
 ### Install Dependencies
 
 ```bash
-cd PyQt_Foraging_Control/FeedbackControl
+cd FeedbackControl
 pip install -r requirements.txt
 ```
 
