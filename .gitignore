@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+
+# Data files
+data/
+logs/
+*.log
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Test outputs
+.test_results/
+coverage/
+
+# Documentation builds
+docs/_build/
+
+# Environment variables
+.env
+.env.local
+
+# Python cache
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Compiled Python
+*.pyc
+*.pyo
+*.pyd
+
+# Installation
+*.egg
+*.egg-info/
+
+# Config files
+config.ini
+config.json
+
+# Models
+models/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# OS generated files
+ehthumbs.db
+Desktop.ini
+
+# Python specific
+.Python
+
+# Logs
+*.log
+
+# Coverage
+.htmlcov/
+.coverage
+
+# IDE
+.idea/
+*.iml
+
+# Virtual environment
+.env/
+venv/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# PyCharm
+.idea/
